@@ -1,0 +1,186 @@
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    /* Fundo escuro como nas imagens */
+    background-color: #282a36; /* Cor escura (Dracula background) */
+    color: #f8f8f2;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex; /* Para centralizar o container */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container centralizado e estilizado */
+.container {
+    max-width: 500px;
+    /* Removido margin top/bottom e adicionado ao body para centralização total */
+    background-color: #44475a; /* Cor de fundo do painel (Dracula current line/selection) */
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Sombra mais intensa */
+    text-align: center;
+}
+
+/* Título estilizado */
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    /* Cor roxa como nas imagens */
+    color: #bd93f9; /* Cor roxa (Dracula purple) */
+    font-weight: bold;
+}
+
+/* Formulário */
+#item-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#item-form input[type="text"] {
+    padding: 12px;
+    font-size: 16px;
+    /* Borda e fundo escuros, cor da borda sutil */
+    border: 1px solid #6272a4;
+    background-color: #44475a; /* Mesmo fundo do container para se integrar */
+    color: #f8f8f2;
+    border-radius: 5px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+/* Efeito no foco do input (borda roxa ou verde como nas imagens) */
+#item-form input[type="text"]:focus {
+    border-color: #50fa7b; /* Verde neon (Dracula green) */
+    background-color: #44475a; /* Mantém o fundo escuro */
+    outline: none;
+}
+
+/* Quando em modo de edição, a cor de fundo do input muda (similar à imagem 2) */
+#item-form.editing input[type="text"] {
+    background-color: #6272a4; /* Cor mais clara para indicar edição */
+    border-color: #50fa7b;
+}
+
+/* Botões de ação */
+#item-form button {
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: bold;
+}
+
+/* Botão principal - Adicionar/Atualizar */
+#btn-save {
+    /* Cor verde neon como nas imagens */
+    background-color: #50fa7b; /* Verde neon (Dracula green) */
+    color: #282a36; /* Texto escuro */
+}
+
+/* Efeito hover no botão de salvar */
+#btn-save:hover {
+    background-color: #44e56f; /* Verde um pouco mais escuro/saturado no hover */
+    transform: translateY(-1px);
+}
+
+/* Botão de cancelar */
+#btn-cancel {
+    /* Cor vermelha como nas imagens */
+    background-color: #ff5555; /* Vermelho (Dracula red) */
+    color: #f8f8f2; /* Texto claro */
+    font-weight: normal; /* Para diferenciar do botão principal */
+}
+
+/* Efeito hover no botão de cancelar */
+#btn-cancel:hover {
+    background-color: #ff4444;
+    transform: translateY(-1px);
+}
+
+/* Botão de cancelar oculto */
+#btn-cancel.hidden {
+    display: none;
+}
+
+/* Lista de itens */
+#item-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Estilo dos itens na lista */
+#item-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    /* Cor do item da lista (azul-acinzentado como nas imagens) */
+    background-color: #6272a4; /* Cor mais clara (Dracula comment/selection) */
+    border-radius: 5px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito hover nos itens da lista */
+#item-list li:hover {
+    background-color: #7a8ba3; /* Um pouco mais claro no hover */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Nome do item */
+.item-name {
+    flex-grow: 1;
+    text-align: left;
+    font-size: 16px;
+    color: #f8f8f2;
+}
+
+/* Estilo dos botões de ação nos itens */
+.item-actions button {
+    margin-left: 5px;
+    padding: 8px 12px;
+    /* Ajuste de fonte, 214px é muito grande */
+    font-size: 14px; 
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: bold;
+}
+
+/* Botão de editar (laranja) */
+.btn-edit {
+    /* Cor laranja como nas imagens */
+    background-color: #ffb86c; /* Laranja (Dracula orange) */
+    color: #282a36; /* Texto escuro */
+}
+
+/* Hover no botão de editar */
+.btn-edit:hover {
+    background-color: #ffa653;
+    transform: translateY(-1px);
+}
+
+/* Botão de excluir (vermelho) */
+.btn-delete {
+    /* Cor vermelha como nas imagens */
+    background-color: #ff5555; /* Vermelho (Dracula red) */
+    color: #f8f8f2; /* Texto claro */
+}
+
+/* Hover no botão de excluir */
+.btn-delete:hover {
+    background-color: #ff4444;
+    transform: translateY(-1px);
+}
